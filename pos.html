@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kasir POS</title><link rel="stylesheet" href="/css/style.css"></head>
+<body><header><strong>POS Inventaris / Kasir</strong><button id="logoutBtn" class="secondary">Logout</button></header>
+<main class="container"><h1>Kasir</h1><p id="welcome"></p>
+<div class="pos-layout"><section class="panel"><h2>Daftar Produk</h2><div id="productList" class="product-list"></div></section>
+<section class="panel"><h2>Keranjang</h2><div id="cartList"></div><h3>Total: <span id="total">Rp0</span></h3>
+<label>Nominal pembayaran<input id="payment" type="number" min="0" placeholder="Masukkan pembayaran"></label>
+<button id="checkoutBtn">Checkout</button><p id="message" class="message"></p><div id="receipt"></div></section></div>
+<section class="panel"><h2>Riwayat Transaksi Saya</h2><div id="history"></div></section></main>
+<script src="/js/cashier.js"></script></body></html>
